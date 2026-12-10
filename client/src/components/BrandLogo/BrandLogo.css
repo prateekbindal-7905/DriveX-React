@@ -1,0 +1,82 @@
+/* src/components/BrandLogo/BrandLogo.css */
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  user-select: none;
+  line-height: 1;
+}
+
+.brand-logo-mark {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.brand-logo:hover .brand-logo-mark {
+  transform: scale(1.05);
+}
+
+.brand-logo-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-logo-wordmark {
+  font-family: var(--font-family);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.brand-logo-x {
+  background: linear-gradient(135deg, #3b82f6 0%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-style: italic;
+  padding-right: 2px;
+}
+
+.brand-logo-tagline {
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+/* Size Variants */
+.brand-logo.sm .brand-logo-mark {
+  width: 32px;
+  height: 32px;
+}
+
+.brand-logo.sm .brand-logo-wordmark {
+  font-size: 1.25rem;
+}
+
+.brand-logo.lg .brand-logo-mark {
+  width: 44px;
+  height: 44px;
+}
+
+.brand-logo.lg .brand-logo-wordmark {
+  font-size: 1.75rem;
+}
+
+/* Support for light backgrounds if placed on a light surface */
+.brand-logo.theme-light .brand-logo-wordmark {
+  color: #0f172a;
+}
+
+.brand-logo.theme-light .brand-logo-tagline {
+  color: #475569;
+}
