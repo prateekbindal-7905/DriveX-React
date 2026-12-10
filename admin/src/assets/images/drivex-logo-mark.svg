@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DriveX Symbol">
+  <defs>
+    <linearGradient id="dxBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="55%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="dxAmberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+  </defs>
+  <!-- Shield / Badge works cleanly on both Light and Dark backgrounds -->
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="#0f172a" stroke="url(#dxBlueGrad)" stroke-width="2.5" />
+  <!-- Dynamic D Curve -->
+  <path d="M17 18 H29.5 C40 18 46.5 23.5 46.5 32 C46.5 40.5 40 46 29.5 46 H17 Z" fill="none" stroke="url(#dxBlueGrad)" stroke-width="5" stroke-linejoin="round" />
+  <!-- Intersecting Kinetic X Blades -->
+  <path d="M26 21.5 L45.5 46.5" stroke="#f8fafc" stroke-width="4.2" stroke-linecap="round" />
+  <path d="M46 17.5 L24.5 46.5" stroke="url(#dxBlueGrad)" stroke-width="4.2" stroke-linecap="round" />
+  <!-- Speed Motion Line -->
+  <path d="M10.5 32 H21" stroke="url(#dxAmberGrad)" stroke-width="3" stroke-linecap="round" />
+</svg>

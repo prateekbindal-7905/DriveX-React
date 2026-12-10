@@ -1,0 +1,71 @@
+/* src/components/MyBookings/MyBookings.css */
+
+.my-bookings-section {
+  padding-top: 150px;
+  min-height: 80vh;
+}
+
+.my-bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.my-booking-card {
+  background: var(--color-surface);
+  border: var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.my-booking-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.my-booking-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.my-booking-meta i {
+  color: var(--color-primary);
+}
+
+.my-booking-right {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.my-booking-total {
+  text-align: right;
+}
+
+.my-booking-price {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.my-bookings-empty {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--color-surface);
+  border: var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  text-align: center;
+}
