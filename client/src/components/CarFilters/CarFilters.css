@@ -1,0 +1,25 @@
+/* src/components/CarFilters/CarFilters.css */
+
+.filters-sidebar {
+  background: var(--color-surface);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  border: var(--glass-border);
+  align-self: start;
+  position: sticky;
+  top: 100px;
+}
+
+.filters-title {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .filters-sidebar {
+    position: static;
+  }
+}

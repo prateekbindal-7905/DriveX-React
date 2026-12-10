@@ -1,0 +1,87 @@
+/* src/components/CarDetails/CarDetails.css */
+
+.car-details-section {
+  padding-top: 150px;
+  min-height: 80vh;
+}
+
+.car-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.car-gallery {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #111827;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-subtle);
+}
+
+.car-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.car-info-badge {
+  position: static;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.car-info-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.car-info-brand {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+}
+
+.car-pricing-box {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.car-pricing-val {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.features-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.features-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.features-list i {
+  color: var(--color-primary);
+}
+
+.important-info-box {
+  background: var(--color-surface);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 900px) {
+  .car-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
