@@ -1,0 +1,140 @@
+/* src/components/AccountDropdown/AccountDropdown.css */
+
+.account-dropdown {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* High-Visibility Solid Royal Blue User Profile Pill */
+.account-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  height: 40px;
+  padding: 0 1.2rem;
+  background: #2563eb;
+  border: 1px solid #3b82f6;
+  color: #ffffff;
+  border-radius: var(--radius-full);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.45);
+  transition: var(--transition-fast);
+}
+
+.account-trigger-btn:hover,
+.account-trigger-btn.open {
+  background: #1d4ed8;
+  border-color: #60a5fa;
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.6);
+  transform: translateY(-1px);
+}
+
+.account-trigger-label {
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account-trigger-btn .account-chevron {
+  font-size: 0.75rem;
+  transition: transform var(--transition-fast);
+}
+
+.account-trigger-btn.open .account-chevron {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Navigation Menu */
+.account-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 210px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.65), var(--shadow-glow);
+  padding: 0.5rem;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  animation: fadeIn 0.2s ease;
+}
+
+/* Menu Links & Action Buttons */
+.account-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  font-size: 0.925rem;
+  font-weight: 500;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+/* Override .nav-links a::after underline inside the dropdown */
+.account-menu a::after {
+  display: none;
+}
+
+.account-menu-item i {
+  width: 16px;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+.account-menu-item:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-primary);
+}
+
+.account-menu-divider {
+  height: 1px;
+  background: var(--color-border);
+  margin: 0.25rem 0.4rem;
+}
+
+.account-menu-item.logout-item {
+  color: #fca5a5;
+}
+
+.account-menu-item.logout-item i {
+  color: #ef4444;
+}
+
+.account-menu-item.logout-item:hover {
+  background: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
+}
+
+@media (max-width: 768px) {
+  .account-dropdown {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+
+  .account-menu {
+    position: static;
+    margin-top: 0.5rem;
+    width: 220px;
+    box-shadow: var(--shadow-subtle);
+  }
+}
